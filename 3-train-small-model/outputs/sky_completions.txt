@@ -1,0 +1,3 @@
+Sentence beginning: 'The sky is'
+Result: FAILED
+Cannot complete 'The sky is': the token(s) [' sky'] never appeared in the training corpus, so the model has no internal ID (no input/output slot) for them.
