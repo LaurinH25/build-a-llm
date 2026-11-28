@@ -1,0 +1,54 @@
+Prompt: "The 2020 Nobel Prize in Economic Sciences was awarded to"
+
+The 2020 Nobel Prize in Economic Sciences was awarded to the UK’s University of Oxford for its work on quantum computing. The prize went to a group of scientists who have developed methods that allow computers to mimic the behaviour of living systems at the atomic scale.
+
+This has been done through an experiment known as the quantum computer, which is based on what are called “quantum bits” – or qubits. The term quantum refers to something that cannot be described with conventional language, such as time and space. But this is not limited just to physics; it also applies to chemistry, biology, engineering and many other areas of science. Quantum theory describes how these objects can exist in multiple states simultaneously, making them much more complex than classical particles.
+
+While some people consider the idea of quantum mechanics to be too far-fetched to apply to everyday life, others believe it could lead to new technologies that we haven’t even thought about yet. For example, researchers are developing techniques that will enable computers to learn from their mistakes and make better decisions. This is possible because they now understand how our brains process information and develop ways to improve algorithms so they don’t cause harm when they fail.
+
+Quantum Computing is Now Possible
+
+In 1984, the first practical use of quantum computing came into being
+
+
+--------------------------------------------------------------------------------------------
+
+Prompt: "The 2026 Nobel Prize in Economic Sciences was awarded to"
+
+The 2026 Nobel Prize in Economic Sciences was awarded to an international team of researchers from the University of Cambridge and Oxford, who found a way to develop a new type of computer that would help people do their jobs more efficiently. The scientists are now working on a new technology that could make it easier for companies to run simulations or test out ideas before they launch into real production.
+
+A large part of the research is focused on developing software called "AI-based tools" which can be used by businesses to automate processes like manufacturing process control systems and design automation. In this case, they've created an AI system that will automatically predict what kind of materials might be needed based on input data about how many workers work there, as well as other factors such as weather conditions and local climate patterns.
+
+In one example, they're using the system to predict when it's likely that the next crop of tomatoes may come up in the growing season, allowing farmers to prepare ahead of time for possible shortages during critical times. This makes it much less expensive than having to hire additional workers just to keep track of all those tomato plants.
+
+Another example is how they'll use the tool to monitor the health of different types of crops throughout the entire growing season, so growers know exactly where to focus resources and avoid overusing them. By
+
+============================================================================================
+FACT CHECK
+
+Source: official Nobel Prize API (data behind nobelprize.org), checked 29 November 2026
+- https://api.nobelprize.org/2.1/nobelPrizes?nobelPrizeYear=2020&nobelPrizeCategory=eco
+- https://api.nobelprize.org/2.1/nobelPrizes?nobelPrizeYear=2026&nobelPrizeCategory=eco
+
+2020 - correct answer:
+  Paul R. Milgrom and Robert B. Wilson
+  "for improvements to auction theory and inventions of new auction formats" (announced 12 October 2020)
+  Model said: the University of Oxford, for work on quantum computing.
+  Verdict: completely wrong. Wrong people, wrong topic, and the prize is awarded to people, never to a university.
+
+2026 - correct answer:
+  Robert E. Hall and Michael Woodford
+  "for microeconomic foundations of macroeconomic stabilisation" (announced 12 October 2026)
+  Model said: an international team from Cambridge and Oxford, for AI-based business tools.
+  Verdict: completely made up.
+
+Observations:
+- 2026 is a real knowledge cutoff: SmolLM2 was released in late 2024, so it cannot know a prize from
+  October 2026. It does not say "I don't know" but invents a confident answer (hallucination).
+- 2020 is NOT a cutoff problem: the prize was announced years before the model was trained and was
+  probably in its training data. A 135M-parameter model can store very few specific facts, so it gets
+  it wrong anyway.
+- Both answers read the same way: fluent, confident, newspaper style. From the text alone you cannot
+  tell which answer the model could have known.
+- Business relevance: do not rely on a model's recall for facts or recent events. Provide current
+  sources in the context or use search tools, and verify against reliable sources.

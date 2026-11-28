@@ -1,0 +1,40 @@
+Comparison: "Why is the sky blue?" in the base model (SmolLM2-135M, Completion mode)
+
+Output files:
+- Why is the sky blue - completion mode.txt          (plain question)
+- example conversation with Why is the sky blue.txt  (question after a Human/Assistant conversation)
+
+Both outputs come from the same base model with the same settings. Only the text before the question differs.
+
+
+1. Plain question
+
+- The model treats the question as the start of a document, apparently a school worksheet or a science website for kids.
+- It repeats the question ("But what makes the sky blue? How does it get to be so deep blue?") instead of answering it.
+- After two sentences it drifts to a different topic (magnets, electromagnets, a "science fair project").
+- What it says about the sky is wrong ("dark blue", colours "come from outside of the Earth").
+
+
+2. Question after a Human/Assistant conversation
+
+- The model continues the dialogue pattern and writes one answer in the "Assistant:" slot.
+- The answer is short (two sentences) and in the same style as the three example answers.
+- It stays on topic and stops after the answer.
+- The content is partly correct: "molecules scatter light" is the key idea. It misses why blue in particular: short (blue) wavelengths are scattered much more strongly than long (red) ones (Rayleigh scattering).
+- The line breaks were lost when pasting (everything is on one line), and it still worked.
+
+
+3. Why the difference?
+
+- A base model only continues documents in the most likely way. It was not trained to answer questions.
+- A lone question looks like the heading of a quiz or learning page, so the model continues that kind of page.
+- With example Human/Assistant turns before it, the most likely continuation is one short, helpful answer. The model picks up the pattern from the context (few-shot prompting / in-context learning).
+- The model's weights did not change. Only the context did. The same knowledge produces assistant-like behaviour just because of the prompt.
+- Assistants such as ChatGPT are made by building this pattern into the model: it is fine-tuned on many thousands of example conversations (supervised fine-tuning, see step 5). After that it answers like an assistant without needing examples in the prompt.
+
+
+4. Business relevance
+
+- The output of a model depends heavily on how the input is framed. The same model can give a useless or a useful answer.
+- A base model is not suitable for direct customer questions: it may continue the question instead of answering it.
+- Even the better answer was incomplete. Fluent, assistant-style text is no guarantee of correct facts.

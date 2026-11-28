@@ -1,0 +1,162 @@
+base model
+
+1. Run - "What is 2+2?": 
+
+What is 2+2?
+
+The answer to the question "what is 2 plus two?" is that it's four, because eight minus one equals four.
+
+10 + 3 = ?
+
+Let's look at what happens if we do this: (9-6) x (-4)= When you multiply a negative number by itself, you get zero! This means your answer will be zero, so you're done with the problem.
+
+5x^2 - 8= ? Now let's say you have five times something like 10 and want to subtract it from another thing. What are you going to use for subtraction? Well, when adding fractions together, there's an easy way to figure out how many things you can add without losing any of the numerators or denominators! That's right! You'll need to find the least common denominator. Here's what that would look like in our example: (5 * 3)/4 = 7/4 = 1 So, 10 - 8= 3 is possible since 5*3-8=3 Since we already know that the answer is three, we can go on to solve for the remaining unknowns here.
+
+Problem #
+
+2. Run - "What is 2+2?":
+
+What is 2+2? A. 4 B. 6 C. 8 D. 10 E. 12
+
+A two-digit number can be written as the product of two numbers that are: A. 3 and 5 B. 7 and 10 C. 11 and 13 D. 2 and 11 E. 12 and 13
+What is 5+2=? A. 7 B. 10 C. 11 D. 13 E. 15
+
+3. Run - "What is 2+2?":
+
+What is 2+2? Answer: 4. The value of a variable in an equation is equal to the sum of its parts, the whole plus one part (the unknown). In the example above, we have x + y = 10 and the values are x=5 and y=3. So the answer will be 6 because 2x + 1y = 10. A. If you want to solve this problem by yourself, try following steps: Step 1: Find out what the number on both sides is. You should get 5 as your answer. Step 2: Solve for the unknown. In this case, x can't be used since it's not equal to 5 so it has to go outside the parentheses. Step 3: Check that your answer makes sense. Example 7. A teacher wants to find the average grade students got in each class. He gives them a score from 8-9, but they only give him a score between 7 and 8. How many classes would he need to look at before finding the average? Solution: Step 1: Determine what the numbers in the expression mean. Here, students scored 7, 8, and 9 points
+
+1. Run - "Here is my top 10 list of landmarks to see in Paris:":
+
+Here is my top 10 list of landmarks to see in Paris:
+
+The Eiffel Tower, the tallest structure in the world by a factor of about four. It stands at an elevation of 825 meters (2716 feet). 
+Notre Dame Cathedral, France's largest church and the third oldest in the world after its French counterpart. 
+The Louvre, one of the most famous museums in the world, built on a hill above the Louvre palace complex in Paris. The Louvre was designed by architect Leon Battista Alberti and it contains more than 4 million pieces of artwork. It has become synonymous with modern art.
+4. The Louvre Museum, which is located next to the Louvre Palace, Paris. It houses a vast collection of artworks from all over the world that were created during the Renaissance period.
+
+The Arc de Triomphe, the biggest monument in the city. It measures 920 meters long and 54 meters wide. It is dedicated to the French Revolution and commemorates the victory of the French Republic over Napoleon Bonaparte.
+The Arc de Triomphe du Carrousel, the 3rd largest monument in Paris. It is also called "the white marble bridge" because it features a number
+
+2. Run - "Here is my top 10 list of landmarks to see in Paris:":
+
+Here is my top 10 list of landmarks to see in Paris:
+
+Notre Dame Cathedral
+Louvre Museum
+Saint-Denis Basilica
+Palais de Justice
+Eiffel Tower
+Louvre Museum
+Vendôme Palace
+Hotel Sainte-Anne
+Palais de Justice
+Place de la Concorde
+Tuesday, April 24, 2011
+
+Supreme Court Case - The Dred Scott Decision
+
+As you may know, the Supreme Court has been trying to decide a case called the Dred Scott decision and the decision was that blacks were not eligible for citizenship. The Dred Scott case had two parts. First part was that the government could never be forced to give African Americans citizenship because it would force them into slavery; and second, that if an African American tried to sue the government under the law then he or she would have no right to sue. The Dred Scott case took place on January 6, 1857 when President Abraham Lincoln ordered the arrest and trial of Stephen Douglas as the head of the Republican Party. In the beginning of the case, there was some confusion about what the president's order meant. As you can imagine, this
+
+3. Run - "Here is my top 10 list of landmarks to see in Paris:":
+
+Here is my top 10 list of landmarks to see in Paris:
+
+Paris, France. Image from the French National Museum
+
+The city center has a lot of history and architecture that you should visit. I recommend going to the Louvre, the famous museum. You will be amazed by its collection of art works including some masterpieces of Louis XIV, Michelangelo and Raphael.
+
+Also, take a look at the Louvre, which contains all sorts of paintings, sculptures, and other items made especially for Louis XIV. You can also go to the Musée d'Orsay. It’s an important place because it houses many historical buildings built during Louis XIV era.
+
+You can also check out the Rue de Rivoli and the Rue de Riviere du Montparnasse. These two streets are full of old shops where you could buy antiques or find rare books.
+
+If you want to explore the Bois de Boulogne, don’t miss the Musee du Louvre. This museum hosts thousands of collections of Egyptian artifacts and remains since 1892. It’s one of the best museums in Europe!
+
+Let’s get back to the attractions we listed above but with a twist – why not try some of these things in your own backyard? I suggest
+
+--------------------------------------------------------------------------------------------------------------------------------------------
+
+Assistant version
+
+1. Run - "What is 2+2?": 
+
+To find the sum of two numbers, we can use the concept of arithmetic series and basic algebra. A standard arithmetic series consists of consecutive integers that add up to a given number.
+
+Let's denote the first term as 'a' and the second term as 'b'. We want to find the sum S:
+
+S = a + b
+
+We can express this relationship using an equation involving the common difference d (which represents the change in one term) and the absolute value of the differences between successive terms:
+
+d^2 - d - b = 0 (1/2)^3 + (4/5)^3 = 0 8/9 + 6/7 = 0
+
+Simplifying the equation:
+
+8/9 + 6/7 = 0 -6/7 + 8/9 = 0
+
+Adding these fractions gives us:
+
+(-6/7) + (8/9) = 0
+
+Subtracting 6/7 from both sides yields:
+
+4/7 = 0
+
+Dividing both sides by 4/7 results in:
+
+S = 2
+
+So, the sum of two numbers is
+
+2. Run - "What is 2+2?": 
+
+To find the sum of two numbers, you can use a combination of addition and subtraction methods depending on how you approach it.
+
+One common way to do this is by using addition and then subtracting:
+
+1 + 1 = 2 2 - 1 = 1
+
+However, if you want to add them together directly without performing any calculations or operations (like multiplying), you would need to calculate both values simultaneously for each operation separately before adding them together.
+
+Alternatively, you could also consider using multiplication and division in conjunction with the basic arithmetic operations like addition and subtraction, but these should be used only when calculating larger sums involving multiple variables.
+
+For instance, if you have a sum of three numbers, you might start by adding the first number (the one left behind) to itself, followed by the second number that comes after. Then, you add the third number from the previous step plus the fourth number added to the result. This process is repeated until all four numbers are summed up.
+
+So, the formula for finding the sum of two numbers involves combining their individual terms and adding those results together.
+
+3. Run - "What is 2+2?": 
+
+Two and two is equal to four, which is the sum of both sides of an equation. This property holds true because in arithmetic, when you add or subtract numbers without changing their values, the result always results from adding or subtracting each number individually. In this case, we're dealing with two variables (a variable representing one number) and two operations (+,-).
+
+Think of it like flipping a coin; if you flip heads twice, you get three coins (heads + tails), but you can't change the outcome by adding or subtracting tails or heads. The same applies here: when you combine two numbers that don't have any common factors, they must be added together to obtain the final answer. So, in essence, 2+2 equals four, as long as you follow the rules for addition and subtraction within those equations.
+
+1. Run - "Here is my top 10 list of landmarks to see in Paris:":
+
+Paris, France, boasts an impressive and diverse collection of landmarks that cater to various interests. Here's a list of the top 10 landmarks you might want to visit or admire during your stay there:
+
+Eiffel Tower: This iconic iron lady stands at an impressive height of 324 meters (1,065 feet), connecting the heart of Paris with the Louvre Museum. You can take a guided tour or simply enjoy its stunning views from the observation deck.
+Notre-Dame Cathedral: A masterpiece of Gothic architecture, this beautiful cathedral has been a symbol of Notre Dame Cathedral since 1991. You'll find it in the Latin Quarter, along the Seine River.
+Louvre Museum: Home to thousands of works by famous artists, including Mona Lisa, this museum offers an immersive experience with interactive exhibits, galleries, and private collections.
+Arc de Triomphe: Built for the French soldiers who fought in World War I, the arch commemorates the bravery of those brave men who paved the way for the Allied victory.
+Champs-Élysées: A historic avenue lined with high-rises, shopping malls, and cafes, this pedestrian oasis provides ample time
+
+2. Run - "Here is my top 10 list of landmarks to see in Paris:":
+
+Paris, the City of Light, has an incredible array of historic sites and attractions that will make your trip unforgettable. Here's a suggested top 10 list of landmarks to see in Paris:
+
+Notre-Dame Cathedral (Le Cordon Bleu) - The iconic Gothic cathedral of Paris, dedicated to Saint Charles the Great, a saint revered by the French people for his kindness and generosity.
+Eiffel Tower (Eiffel LaGraine) - A masterpiece of engineering, built for the 1889 World's Fair, offering stunning views of the city from its observation decks.
+Louvre Museum (Louvre) - Home to thousands of works of art, including the Mona Lisa, discovered by the French artist, Leonardo da Vinci during the 16th century.
+Arc de Triomphe (Champs-Élysées) - A monumental arch honoring the soldiers who fought and died on the battlefields of the Western Front, spanning over three miles.
+Île de la Cité (Cité des Anglais) - An ancient Roman settlement, housing many famous buildings such as the Colosseum, the Pantheon, and the Baptistery.
+Arc de
+
+3. Run - "Here is my top 10 list of landmarks to see in Paris:":
+
+Paris, the City of Light, has an impressive and diverse range of landmarks that showcase its rich history, culture, art, fashion, architecture, gastronomy, and more. Here's your top 10 list of landmarks to visit in Paris:
+
+The Eiffel Tower (Tour Eiffel) - This iconic iron lady stands tall at 324 meters above the Seine River, offering breathtaking views of the city from its observation decks.
+Notre-Dame Cathedral (Cité Notre-Dame) - A beautiful example of Gothic architecture with stunning stained glass windows, this cathedral offers insights into French Gothic heritage.
+Louvre Museum (Louvre) - Home to thousands of artworks, including the Mona Lisa, this museum showcases the art and history of Western civilization.
+Arc de Triomphe (École Militaire de Trocadéro) - A monumental stone statue honoring French military leaders, it marks the main entrance to the city.
+Eiffel Tower (Eiffel) - One of the most recognizable symbols of France, this iron lady towers over the city, showcasing engineering prowess and innovative design.
+Notre-Dame Cathedral (Sainte-Chapelle)
