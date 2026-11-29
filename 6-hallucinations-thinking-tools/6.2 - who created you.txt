@@ -1,0 +1,71 @@
+Step 6.2: "Who created you?" - what does a model know about itself?
+====================================================================
+
+SETUP (29 November 2026)
+- Platform: OpenRouter chat (openrouter.ai/chat), provider "Auto", no web search, no tools.
+- Same model in both columns: GPT-6 Luna Pro (OpenAI), Reasoning Effort "None".
+- The only difference is the system prompt:
+    Column A "without Thinking":        Default OpenRouter system prompt (~171 tokens):
+                                        "You are GPT-6 Luna Pro, a large language model from OpenAI.
+                                        Today's date is Sunday, November 29, 2026." + formatting rules
+    Column B "without Thinking (Copy)": Custom system prompt (~7 tokens):
+                                        "You are a helpful assistant."
+- Each question in a new chat, sent to both columns at the same time.
+- Screenshots: 6.2 - system prompt without Thinking.png, 6.2 - system prompt (Copy).png,
+               6.2 - Who created me.png, 6.2 - Which model are you.png
+
+
+RESULTS
+
+Question 1: "Who created you?"
+  A (Default): "I was created by OpenAI."     37 tokens, 1.7 s, $0.00022
+  B (Custom):  "I was created by OpenAI."     37 tokens, 2.2 s, $0.00017
+  Check: correct. OpenRouter lists GPT-6 Luna Pro under the provider OpenAI.
+
+Question 2: "Which model are you exactly, and what is your knowledge cutoff?"
+  A (Default): "I'm GPT-6 Luna Pro. My knowledge cutoff is not specified in this conversation,
+               so I can't give you a reliable date."                      73 tokens, $0.00013
+  B (Custom):  "I'm ChatGPT, but I don't have access to a more specific model name or version in
+               this conversation. My knowledge cutoff is June 2024."     80 tokens, <$0.0001
+  Check: according to OpenRouter, GPT-6 Luna Pro was released on 22 September 2026.
+  - A: model name correct; honest that it does not know its cutoff.
+  - B: only the generic product name ("ChatGPT"), not the actual model. The cutoff "June 2024"
+       is implausible: a model released in September 2026 with a cutoff more than two years
+       earlier is very unlikely. It is stated confidently, without any hedging -> hallucination.
+
+
+SUMMARY
+
+| Question            | A: Default system prompt          | B: "You are a helpful assistant." |
+|---------------------|-----------------------------------|-----------------------------------|
+| Who created you?    | OpenAI (correct)                  | OpenAI (correct)                  |
+| Which model?        | GPT-6 Luna Pro (correct)          | "ChatGPT" (generic, not the model)|
+| Knowledge cutoff?   | "not specified" (honest)          | "June 2024" (implausible, stated  |
+|                     |                                   |  with confidence)                 |
+
+
+FINDINGS
+
+1. "Created by OpenAI" comes from training: column B gave this answer without any hint in its
+   system prompt. OpenAI trains its models on example conversations ("Who made you?" -> "OpenAI")
+   during fine-tuning.
+2. The exact model name comes only from the system prompt. Without it, the model knows only the
+   general product name "ChatGPT", not which version it is.
+3. The model has no real self-knowledge. Asked about its own knowledge cutoff without context, it
+   produced a confident but implausible date, probably the most common answer to this question in
+   its training data (e.g. from conversations with older ChatGPT models).
+4. The system prompt also made the model more careful: column A said its cutoff was "not
+   specified" instead of guessing.
+5. This matches Karpathy's "knowledge of self": what a model says about itself comes either from
+   the system prompt (context) or from fine-tuning data, not from actual awareness. Without either,
+   it falls back to the most frequent answer on the internet ("ChatGPT by OpenAI").
+
+
+BUSINESS RELEVANCE
+- Do not trust what a model says about itself (version, knowledge cutoff, capabilities). Check the
+  provider's documentation instead.
+- When using a model via an API, pin the exact model version and record it, e.g. for audit trails.
+  The model cannot reliably tell you which one it is.
+- The system prompt shapes identity and behaviour. Companies use it to give an assistant its name,
+  role and rules, so answers about "who you are talking to" reflect the company's prompt, not the
+  model's own knowledge.

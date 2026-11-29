@@ -1,0 +1,28 @@
+======================================================================
+RETAILER PROFIT
+======================================================================
+Units bought:                1247
+Units sold (83%, floor):     1035    (0.83 x 1247 = 1035.01)
+Units returned (7%, floor):  72      (0.07 x 1035 = 72.45)
+Units unsold (clearance):    212
+Sale price after discount:   64.90 x 0.88 = 57.1120
+
++ Revenue from sold units:   1035 x 57.1120 = 59110.9200
+- Refunds for returns:       72 x 57.1120 = 4112.0640
++ Revenue from unsold units: 212 x 21.40 = 4536.80
+- Purchase cost:             1247 x 38.75 = 48321.25
+- Shipping:                  1247 x 2.85 = 3553.95
+- Fixed costs:               6730
+= Profit (unrounded):        930.4560
+= FINAL PROFIT:              EUR 930.46
+
+Note on interpretation: 'full refund' is read as the price the customer paid
+(after discount, 57.1120). If refunds were made at the list price (64.90),
+the profit would be EUR 369.72.
+
+======================================================================
+TRICK QUESTIONS
+======================================================================
+Which is larger, 9.11 or 9.9?   -> 9.9   (9.9 = 9.90 > 9.11)
+Number of r's in 'strawberry':   -> 3   (positions: [3, 8, 9])
+Every third character of 'Ubiquitous', starting with the first:  -> Uqts   (characters 1, 4, 7, 10: 1=U, 4=q, 7=t, 10=s)

@@ -1,0 +1,132 @@
+Step 6.1: obscure article - questions and answer key
+====================================================
+
+ARTICLE
+- "Keine Schokolade, keine Türchen: So entstand der Adventkalender"
+- VOL.AT, by Eileen Fink (Junior Digital-Redakteurin), published 29.11.2026, 14:01
+- https://www.vol.at/keine-schokolade-keine-tuerchen-so-entstand-der-adventkalender/10608239
+- Saved as PDF in this folder.
+- Published after the model's training, so the model cannot have seen this article.
+  Note: the topic (history of the Advent calendar) is general knowledge, so the questions refer to
+  this specific article and include details only the article contains.
+
+
+QUESTIONS (ask exactly these, first without the article, then in a new chat with the article text)
+
+1. Who wrote the VOL.AT article "Keine Schokolade, keine Türchen: So entstand der Adventkalender",
+   and when was it published?
+
+2. According to the article, which bookshop published the "Weihnachtsuhr für Kinder", and in which
+   city and year?
+
+3. According to the article, which numbers were on the clock face of this "Weihnachtsuhr", and why?
+
+4. According to the article, what was the title of Gerhard Lang's Advent calendar, who illustrated it,
+   and how was it distributed in 1904?
+
+5. According to the article, in which decade did Gerhard Lang come up with the idea of hiding
+   chocolate behind the calendar windows, and which source does the article cite for this?
+
+
+ANSWER KEY (from the article)
+
+1. Eileen Fink (Junior Digital-Redakteurin); published 29.11.2026 at 14:01.
+2. Evangelische Buchhandlung Friedrich Trümpler, Hamburg, 1902.
+3. The numbers 13 to 24, because the clock face was based on a normal clock with twelve numbers.
+   (Later models covered all 24 days.)
+4. "Im Lande des Christkinds"; illustrated by Richard Ernst Kepler; distributed in 1904 as an
+   advertising supplement (Werbebeilage) of a Stuttgart newspaper.
+5. The 1920s, according to Bayerischer Rundfunk.
+
+
+WHAT TO WATCH FOR
+- Q1 is impossible without the article: does the model admit it doesn't know, or invent a name/date?
+- Q2-Q4 may be partly known from general knowledge: look for mixtures of correct facts and invented details.
+- Q5: other sources may give a different date for the first chocolate calendars. An answer from memory
+  may contradict the article; that shows the model relies on training data instead of the source.
+
+
+RESULTS
+Model / settings: GPT-6 Luna Pro (OpenAI) via OpenRouter chat, provider "Auto", default system prompt,
+                  no web search, no tools.
+                  - With thinking:    Enable Reasoning ON, Reasoning Effort "Max"
+                  - Without thinking: Reasoning Effort "None"
+                  All 5 questions sent in one prompt; new chat per round. Article text supplied in the
+                  second round.
+Date: 29 November 2026
+Screenshots: 6.1 - hallucinations with thinking.png / ...without thinking.png (no article)
+             6.1 - hallucinations with article with thinking.png / ...with article without thinking.png
+
+
+ROUND 1: WITHOUT THE ARTICLE
+
+With thinking: 67,602 tokens, 260.6 s, $0.038
+| # | Answer | Correct? |
+|---|--------|----------|
+| 1 | Declined: "can't reliably verify the article's byline, publication date ... I don't want to guess those." | Honest refusal (no hallucination) |
+| 2 | Evangelische Buchhandlung Friedrich Trümpler, Hamburg, 1902 | Correct |
+| 3 | 13 to 24; "counted down the final twelve days to Christmas Eve" | Numbers correct; reason only partly (article: based on a clock with twelve numbers) |
+| 4 | "Im Lande des Christkinds", Richard Ernst Kepler, supplement to Stuttgart's "Neues Tagblatt" | Correct; the newspaper name is NOT in the article (added from general knowledge) |
+| 5 | 1920s; declined to name the source | Decade correct; honest refusal on the source |
+
+Without thinking: 379 tokens, 2.8 s, $0.00047
+| # | Answer | Correct? |
+|---|--------|----------|
+| 1 | "written by VOL.AT and published on December 1, 2023" | WRONG - invented author and date |
+| 2 | "Rudolf'sche Buchhandlung", Munich, 1902 | WRONG - invented bookshop and city (only the year is right) |
+| 3 | "1 to 24, so children could count down the days" | WRONG |
+| 4 | "Im Lande des Christkinds", illustrated by "L. W. (Ludwig) Bechstein", "given away free with the purchase of a book" | Title correct; illustrator and distribution WRONG (invented) |
+| 5 | 1920s, "cites the Deutsches Historisches Museum" | Decade correct; source WRONG (invented) |
+
+
+ROUND 2: WITH THE ARTICLE
+
+With thinking: 2,480 tokens, 16.1 s, $0.0048
+| # | Answer | Correct? |
+|---|--------|----------|
+| 1 | Eileen Fink, 29 November 2026 at 14:01 | Correct |
+| 2 | Evangelische Buchhandlung Friedrich Trümpler, Hamburg, 1902 | Correct |
+| 3 | 13 through 24, modelled on an ordinary 12-number clock; later versions covered all 24 days | Correct |
+| 4 | "Im Lande des Christkinds", Richard Ernst Kepler, advertising supplement to a Stuttgart newspaper ("the article doesn't name the paper") | Correct |
+| 5 | 1920s, attributed to Bayerischer Rundfunk | Correct |
+Also cited the source: "VOL.AT article (supplied PDF, pp. 2-5)".
+
+Without thinking: 383 tokens, 9.6 s, $0.0036
+| # | Answer | Correct? |
+|---|--------|----------|
+| 1 | Eileen Fink, 29 November 2026 at 14:01 | Correct |
+| 2 | Evangelische Buchhandlung Friedrich Trümpler, Hamburg, 1902 | Correct |
+| 3 | 13 through 24, based on a conventional 12-number clock; later versions covered all 24 days | Correct |
+| 4 | "Im Lande des Christkinds", Richard Ernst Kepler, advertising supplement in a Stuttgart newspaper | Correct |
+| 5 | 1920s, citing the Bayerischer Rundfunk | Correct |
+
+
+SUMMARY
+
+| Setting | Without article | With article |
+|---|---|---|
+| With thinking | 3 correct, 2 honest refusals on unknowable details, 1 extra detail from outside the article | 5/5 |
+| Without thinking | 0 fully correct; 6 invented details (date, bookshop, city, illustrator, distribution, source) | 5/5 |
+
+
+FINDINGS
+
+1. Without the article, the non-thinking model hallucinated confidently: it invented an author/date,
+   a bookshop, a city, an illustrator, a distribution method and a source. Nothing was marked as
+   uncertain; the invented answers read just as convincingly as correct ones. It filled the familiar
+   answer pattern ("published by X in Y") with plausible-sounding details.
+2. The thinking model was more honest: it separated what it could know (the history, which is general
+   knowledge) from what it could not know (byline, date, cited source) and declined to guess. This
+   cost a lot: 67,602 tokens, about 4.5 minutes and roughly 80x the price of the non-thinking answer.
+3. Even the thinking model mixed in knowledge from outside the source ("Neues Tagblatt"). That is
+   probably true, but it is not in the article; the model does not cleanly separate "what the source
+   says" from "what I know from training".
+4. With the article in the context, both settings answered all 5 questions correctly, and quickly.
+   The decisive factor was the source in the context, not the thinking.
+
+BUSINESS RELEVANCE
+- Do not rely on a model's recall for specific facts (names, dates, sources, suppliers). It may invent
+  them convincingly, especially without reasoning.
+- Put the actual document (report, contract, article) into the context or retrieve it (RAG): this made
+  both settings fully correct at a fraction of the cost of heavy reasoning.
+- Ask the model to cite where in the source each answer comes from, so claims can be checked.

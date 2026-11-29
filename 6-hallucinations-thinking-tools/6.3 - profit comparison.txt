@@ -1,0 +1,60 @@
+Step 6.3: retailer profit, thinking vs. non-thinking model
+=========================================================
+
+MODELS AND SETTINGS (recorded 29 November 2026)
+- Platform: OpenRouter chat (openrouter.ai/chat), provider "Auto", OpenRouter default system prompt
+- Thinking model:     GPT-6 Luna Pro (OpenAI), Enable Reasoning ON, Reasoning Effort "Max"
+- Non-thinking model: GPT-6 Luna Pro (OpenAI), reasoning switched off
+    [Reasoning Effort None]
+- Same model in both columns, so the only difference is the reasoning setting.
+- Every run in a new chat; one prompt sent to both columns at the same time.
+
+CORRECT ANSWER (executed code, see code_checks_output.txt): EUR 930.46
+  (Alternative reading, refund at list price instead of the paid discounted price: EUR 369.72)
+
+
+RESULTS (final runs)
+--------------------
+
+Prompt + "Give only the final answer"          Screenshot: 6.3 - final answer.png
+  Thinking (Max):  EUR 930.46    correct    1,005 tokens   5.8 s   $0.00069
+  No thinking:     EUR 7,728.98  WRONG         35 tokens   1.6 s   $0.00025
+                   (off by about EUR 6,800; no working shown)
+
+Prompt + "Show the calculation before answering"
+                   Screenshots: 6.3 - calculation with thinking.png,
+                                6.3 - calculation without thinking.png (+ ...thinking2.png)
+  Thinking (Max):  EUR 930.46    correct    2,898 tokens  12.6 s   $0.0018
+  No thinking:     EUR 938.46    WRONG        608 tokens   3.9 s   $0.00048
+                   All steps and the method are right, except one multiplication:
+                   963 x 57.112 = 54,998.856 (correct), but the model wrote 55,006.856 (+8.00).
+                   That single slip carries through to a final answer that is EUR 8 too high.
+                   It also labels the 963 units "full-price sales" although it uses the discounted price.
+
+
+OBSERVATIONS
+------------
+1. Accuracy: the thinking model was correct in both runs. The non-thinking model was wrong in both.
+2. Final answer only, no thinking: with only ~35 tokens the model had no room for intermediate
+   steps, so it produced a plausible-looking but far-off number. ("Models need tokens to think.")
+3. Show the calculation, no thinking: writing the steps out gave the model visible tokens to work
+   in, and the result got much closer (EUR 938.46 instead of EUR 7,728.98). But one arithmetic
+   slip in a single step was enough to make the final number wrong. The answer looks fully
+   worked out and trustworthy, which makes the error harder to spot than an obviously wrong number.
+4. With thinking, ~1,000-2,900 hidden reasoning tokens were used. The reasoning itself is not
+   shown, only paid for. The final answers look identical in format, so you cannot tell from the
+   answer alone whether it was computed carefully.
+5. Cost and speed: thinking was about 3x more expensive and 3-4x slower, but correct.
+6. Controlling the model was not straightforward: in a first attempt (screenshots not kept),
+   the column with "Enable Reasoning" OFF still showed a reasoning section and ran Python code in
+   a shell on its own, which made it correct for the wrong reason (a tool, not the model).
+   "Reasoning off" did not reliably mean no reasoning, and the model used tools without being asked.
+
+
+BUSINESS RELEVANCE
+------------------
+- For multi-step financial calculations (profit, invoices, budgets), a non-thinking model can be
+  confidently wrong, even when it shows a neat calculation.
+- Thinking models are much more reliable here, but cost more and take longer.
+- The safest approach is to have the number computed by executed code (or a spreadsheet) and to
+  use the model only to set up and explain the calculation.

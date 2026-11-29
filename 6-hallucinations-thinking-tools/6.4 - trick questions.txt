@@ -1,0 +1,88 @@
+Step 6.4: trick questions - without code and with executed code
+================================================================
+
+SETUP (29 November 2026)
+- Platform: OpenRouter chat (openrouter.ai/chat), provider "Auto", default system prompt.
+- Thinking model:     GPT-6 Luna Pro (OpenAI), Enable Reasoning ON, Reasoning Effort "Max"
+- Non-thinking model: GPT-6 Luna Pro (OpenAI), Reasoning Effort "None"
+- Round 1: each question in a new chat, with "Do not use code or tools."
+- Round 2: all three questions in one prompt: "Answer these three questions by writing and executing
+  Python code. Show the code and its output."
+- Screenshots: 6.4 - 9.11 or 9.9 without code.png, 6.4 - r's in strawberry without code.png,
+               6.4 - Ubiquitous third char without code.png,
+               6.4 - with thinking and with code.png, 6.4 - without thinking and with code.png
+
+CORRECT ANSWERS (executed locally with Python, see code_checks.py / code_checks_output.txt)
+- Which decimal is larger, 9.11 or 9.9?           -> 9.9   (9.90 > 9.11)
+- Number of r's in "strawberry"                   -> 3     (positions 3, 8, 9)
+- Every third character of "Ubiquitous", from 1st -> "Uqts" (characters 1 U, 4 q, 7 t, 10 s)
+
+
+ROUND 1: WITHOUT CODE
+
+| Question      | With thinking                        | Without thinking                          |
+|---------------|--------------------------------------|-------------------------------------------|
+| 9.11 vs 9.9   | "9.9 is larger, since 9.90 > 9.11"   | "9.9 is larger ... 9.90 and 9.11, and 90  |
+|               | correct, 298 tok, $0.00037           | hundredths is greater than 11 hundredths" |
+|               |                                      | correct, 103 tok, $0.00026                |
+| strawberry    | "There are 3 r's" correct,           | "There are 3 r's" correct,                |
+|               | 146 tok, $0.00028                    | 47 tok, $0.00023                          |
+| Ubiquitous    | "Uqts" correct, 290 tok, $0.00037    | "Uios" WRONG, 27 tok, $0.00022            |
+
+
+ROUND 2: WITH CODE
+
+With thinking (1,504 tokens, 6.9 s, $0.0011):
+    from decimal import Decimal
+    print("1.", "9.11" if Decimal("9.11") > Decimal("9.9") else "9.9")
+    print("2.", "strawberry".count("r"))
+    print("3.", "Ubiquitous"[::3])
+  Output shown: 1. 9.9 / 2. 3 / 3. Uqts                         -> all correct
+
+Without thinking (213 tokens, 2.9 s, $0.00034):
+    print("9.11" if 9.11 > 9.9 else "9.9")
+    print("strawberry".count("r"))
+    print("Ubiquitous"[::3])
+  Output shown under "Output:": 9.9 / 3 / Uio                   -> third answer WRONG
+
+  The code is correct, but the shown output is not what this code produces: "Ubiquitous"[::3]
+  returns "Uqts" when actually run (verified locally, see code_checks_output.txt). "Uio" is not
+  even the right length (4 characters expected). So the model did NOT execute the code; it wrote
+  the code and then predicted ("hallucinated") its output as text.
+  The thinking column's output is shown in a separate output block and matches the real result.
+  This is consistent with real execution, but from the screenshot alone it cannot be fully proven.
+
+
+SUMMARY
+
+| Setting                  | 9.11 vs 9.9 | strawberry | Ubiquitous   |
+|--------------------------|-------------|------------|--------------|
+| Thinking, no code        | correct     | correct    | correct      |
+| No thinking, no code     | correct     | correct    | WRONG (Uios) |
+| Thinking, with code      | correct     | correct    | correct      |
+| No thinking, "with code" | correct     | correct    | WRONG (Uio, code not actually run) |
+| Local executed Python    | 9.9         | 3          | Uqts         |
+
+
+FINDINGS
+
+1. The two famous trick questions (9.11 vs 9.9, strawberry) were answered correctly by both
+   settings. These examples are so well known that newer models have probably been trained on them.
+2. The less familiar question (every third character of "Ubiquitous") was failed by the
+   non-thinking model, twice. The model does not see letters, it sees tokens: "Ubiquitous" is only
+   a few tokens, so picking out single characters at fixed positions is hard without working
+   through it step by step. The thinking model spelled it out in its hidden reasoning (290 tokens
+   vs 27) and got it right.
+3. The most important result: the non-thinking model wrote correct code but showed a wrong
+   "output". It imitated what a code answer looks like instead of running the code. A user who
+   sees code plus output would assume the result was computed, but it was not.
+4. Code only helps if it is actually executed by a tool. "Code in the answer" is not the same as
+   "executed code".
+
+
+BUSINESS RELEVANCE
+- Tasks on exact characters, IDs, account numbers or invoice numbers (counting, extracting,
+  comparing) are error-prone for LLMs because of tokenization.
+- Using code execution makes such results reliable, but only if the tool really runs. Check that
+  the output comes from an execution step (tool call / code interpreter), not from the model's text.
+- When in doubt, run the code yourself (as in code_checks.py) or use deterministic software.
